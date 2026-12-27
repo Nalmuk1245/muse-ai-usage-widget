@@ -1,0 +1,319 @@
+{
+ "_note": "Made-up numbers. Times are relative to _base; demo/mock.js moves them to the current time.",
+ "_base": "2030-01-01T00:00:00.000Z",
+ "usage": {
+  "usedPercent": 46,
+  "resetAt": "2030-01-05T07:00:00.000Z",
+  "checkedAt": "2029-12-31T23:42:00.000Z",
+  "plan": "Free",
+  "extraTokens": null,
+  "source": "demo"
+ },
+ "gpt": {
+  "usedPercent": 22,
+  "resetAt": "2030-01-07T05:00:00.000Z",
+  "fiveHourUsedPercent": 81,
+  "fiveHourResetAt": "2030-01-01T01:24:00.000Z",
+  "checkedAt": "2029-12-31T23:48:00.000Z",
+  "source": "demo"
+ },
+ "claude": {
+  "usedPercent": 9,
+  "resetAt": "2030-01-06T11:00:00.000Z",
+  "fiveHourUsedPercent": 34,
+  "fiveHourResetAt": "2030-01-01T03:36:00.000Z",
+  "checkedAt": "2029-12-31T22:00:00.000Z",
+  "source": "demo cloud (experimental)"
+ },
+ "history": [
+  {
+   "checkedAt": "2029-12-24T23:42:00.000Z",
+   "usedPercent": 30
+  },
+  {
+   "checkedAt": "2029-12-25T05:42:00.000Z",
+   "usedPercent": 33
+  },
+  {
+   "checkedAt": "2029-12-25T11:42:00.000Z",
+   "usedPercent": 36
+  },
+  {
+   "checkedAt": "2029-12-25T17:42:00.000Z",
+   "usedPercent": 40
+  },
+  {
+   "checkedAt": "2029-12-25T23:42:00.000Z",
+   "usedPercent": 43
+  },
+  {
+   "checkedAt": "2029-12-26T05:42:00.000Z",
+   "usedPercent": 46
+  },
+  {
+   "checkedAt": "2029-12-26T11:42:00.000Z",
+   "usedPercent": 49
+  },
+  {
+   "checkedAt": "2029-12-26T17:42:00.000Z",
+   "usedPercent": 52
+  },
+  {
+   "checkedAt": "2029-12-26T23:42:00.000Z",
+   "usedPercent": 56
+  },
+  {
+   "checkedAt": "2029-12-27T05:42:00.000Z",
+   "usedPercent": 59
+  },
+  {
+   "checkedAt": "2029-12-27T11:42:00.000Z",
+   "usedPercent": 62
+  },
+  {
+   "checkedAt": "2029-12-27T17:42:00.000Z",
+   "usedPercent": 65
+  },
+  {
+   "checkedAt": "2029-12-27T23:42:00.000Z",
+   "usedPercent": 68
+  },
+  {
+   "checkedAt": "2029-12-28T05:42:00.000Z",
+   "usedPercent": 72
+  },
+  {
+   "checkedAt": "2029-12-28T11:42:00.000Z",
+   "usedPercent": 2
+  },
+  {
+   "checkedAt": "2029-12-28T17:42:00.000Z",
+   "usedPercent": 3
+  },
+  {
+   "checkedAt": "2029-12-28T23:42:00.000Z",
+   "usedPercent": 7
+  },
+  {
+   "checkedAt": "2029-12-29T05:42:00.000Z",
+   "usedPercent": 12
+  },
+  {
+   "checkedAt": "2029-12-29T11:42:00.000Z",
+   "usedPercent": 13
+  },
+  {
+   "checkedAt": "2029-12-29T17:42:00.000Z",
+   "usedPercent": 17
+  },
+  {
+   "checkedAt": "2029-12-29T23:42:00.000Z",
+   "usedPercent": 21
+  },
+  {
+   "checkedAt": "2029-12-30T05:42:00.000Z",
+   "usedPercent": 22
+  },
+  {
+   "checkedAt": "2029-12-30T11:42:00.000Z",
+   "usedPercent": 27
+  },
+  {
+   "checkedAt": "2029-12-30T17:42:00.000Z",
+   "usedPercent": 31
+  },
+  {
+   "checkedAt": "2029-12-30T23:42:00.000Z",
+   "usedPercent": 32
+  },
+  {
+   "checkedAt": "2029-12-31T05:42:00.000Z",
+   "usedPercent": 36
+  },
+  {
+   "checkedAt": "2029-12-31T11:42:00.000Z",
+   "usedPercent": 40
+  },
+  {
+   "checkedAt": "2029-12-31T17:42:00.000Z",
+   "usedPercent": 42
+  },
+  {
+   "checkedAt": "2029-12-31T23:42:00.000Z",
+   "usedPercent": 46
+  }
+ ],
+ "gptHistory": [
+  {
+   "checkedAt": "2029-12-24T23:42:00.000Z",
+   "usedPercent": 52
+  },
+  {
+   "checkedAt": "2029-12-25T05:42:00.000Z",
+   "usedPercent": 54
+  },
+  {
+   "checkedAt": "2029-12-25T11:42:00.000Z",
+   "usedPercent": 56
+  },
+  {
+   "checkedAt": "2029-12-25T17:42:00.000Z",
+   "usedPercent": 58
+  },
+  {
+   "checkedAt": "2029-12-25T23:42:00.000Z",
+   "usedPercent": 60
+  },
+  {
+   "checkedAt": "2029-12-26T05:42:00.000Z",
+   "usedPercent": 63
+  },
+  {
+   "checkedAt": "2029-12-26T11:42:00.000Z",
+   "usedPercent": 65
+  },
+  {
+   "checkedAt": "2029-12-26T17:42:00.000Z",
+   "usedPercent": 67
+  },
+  {
+   "checkedAt": "2029-12-26T23:42:00.000Z",
+   "usedPercent": 69
+  },
+  {
+   "checkedAt": "2029-12-27T05:42:00.000Z",
+   "usedPercent": 71
+  },
+  {
+   "checkedAt": "2029-12-27T11:42:00.000Z",
+   "usedPercent": 73
+  },
+  {
+   "checkedAt": "2029-12-27T17:42:00.000Z",
+   "usedPercent": 75
+  },
+  {
+   "checkedAt": "2029-12-27T23:42:00.000Z",
+   "usedPercent": 77
+  },
+  {
+   "checkedAt": "2029-12-28T05:42:00.000Z",
+   "usedPercent": 79
+  },
+  {
+   "checkedAt": "2029-12-28T11:42:00.000Z",
+   "usedPercent": 81
+  },
+  {
+   "checkedAt": "2029-12-28T17:42:00.000Z",
+   "usedPercent": 84
+  },
+  {
+   "checkedAt": "2029-12-28T23:42:00.000Z",
+   "usedPercent": 86
+  },
+  {
+   "checkedAt": "2029-12-29T05:42:00.000Z",
+   "usedPercent": 88
+  },
+  {
+   "checkedAt": "2029-12-29T11:42:00.000Z",
+   "usedPercent": 90
+  },
+  {
+   "checkedAt": "2029-12-29T17:42:00.000Z",
+   "usedPercent": 1
+  },
+  {
+   "checkedAt": "2029-12-29T23:42:00.000Z",
+   "usedPercent": 4
+  },
+  {
+   "checkedAt": "2029-12-30T05:42:00.000Z",
+   "usedPercent": 4
+  },
+  {
+   "checkedAt": "2029-12-30T11:42:00.000Z",
+   "usedPercent": 7
+  },
+  {
+   "checkedAt": "2029-12-30T17:42:00.000Z",
+   "usedPercent": 10
+  },
+  {
+   "checkedAt": "2029-12-30T23:42:00.000Z",
+   "usedPercent": 11
+  },
+  {
+   "checkedAt": "2029-12-31T05:42:00.000Z",
+   "usedPercent": 14
+  },
+  {
+   "checkedAt": "2029-12-31T11:42:00.000Z",
+   "usedPercent": 17
+  },
+  {
+   "checkedAt": "2029-12-31T17:42:00.000Z",
+   "usedPercent": 17
+  },
+  {
+   "checkedAt": "2029-12-31T23:42:00.000Z",
+   "usedPercent": 22
+  }
+ ],
+ "claudeHistory": [],
+ "rankings": [
+  {
+   "id": 1,
+   "name": "Inbox check",
+   "frequency": "every minute",
+   "weight": 100,
+   "basis": "Runs most often",
+   "savingHint": "Skip the run when nothing is new"
+  },
+  {
+   "id": 2,
+   "name": "Morning brief",
+   "frequency": "daily",
+   "weight": 34,
+   "basis": "Long context",
+   "savingHint": "Reuse yesterday's summary"
+  },
+  {
+   "id": 3,
+   "name": "Usage snapshot",
+   "frequency": "hourly",
+   "weight": 8,
+   "basis": "Script only",
+   "savingHint": null
+  }
+ ],
+ "candidates": [
+  {
+   "id": 1,
+   "title": "Turn the inbox check into a script",
+   "description": "Wake the agent only for new messages.",
+   "impact": "High",
+   "status": "candidate"
+  },
+  {
+   "id": 2,
+   "title": "Cache the morning brief",
+   "description": "Send only what changed.",
+   "impact": "Medium",
+   "status": "requested"
+  },
+  {
+   "id": 3,
+   "title": "Record usage without the agent",
+   "description": "Already runs as a script.",
+   "impact": "Low",
+   "status": "completed"
+  }
+ ],
+ "settings": {
+  "autoUpdate": false,
+  "updateTime": "08:00",
+  "hiddenPanels": []
+ }
+}

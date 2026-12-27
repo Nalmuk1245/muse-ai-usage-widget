@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>AI Usage demo</title>
+<link rel="stylesheet" href="../src/styles.css"><style>body{margin:0}.wall{min-height:100vh;box-sizing:border-box;padding:28px 20px;display:grid;justify-content:center;align-content:start;gap:20px;background:#e4e1db}.wall.dark{background:#08080a}.frame{border-radius:27px;overflow:hidden}.small{width:170px}.medium,.large{width:min(364px,calc(100vw - 40px))}</style></head>
+<body><div id="app"></div><script type="module">
+// ?view=widget  ?theme=light|dark  ?lang=en  ?state=empty
+import { createActions, fromDashboard, renderUsageMeter, renderUsageWidget } from "../src/index.js";
+import { shiftMock } from "./mock.js";
+import { createUsageCore, memoryStore } from "../server/usage-core.js";
+const q = new URLSearchParams(location.search), app = document.getElementById("app"), locale = q.get("lang") ?? "ko", theme = q.get("theme") ?? "auto";
+const data = q.get("state") === "empty" ? {} : shiftMock(await (await fetch(locale === "en" ? "mock.en.json" : "mock.json")).json()); document.documentElement.lang = locale;
+if (q.get("view") === "widget") {
+  const dark = theme === "dark" || (theme === "auto" && matchMedia("(prefers-color-scheme: dark)").matches); app.className = `wall${dark ? " dark" : ""}`;
+  for (const size of ["small", "medium", "large"]) { const f = document.createElement("div"); f.className = `frame ${size}`; app.append(f); renderUsageWidget(f, fromDashboard({ ...data, demo: true }), { size, theme: dark ? "dark" : "light", locale }); }
+} else {
+  // The real server code with an in-memory store and a pretend Muse reading.
+  const core = createUsageCore({ store: memoryStore(), demoData: () => data, readDemoUsage: async () => ({ usedPercent: 47, checkedAt: new Date().toISOString(), resetAt: new Date(Date.now() + 4 * 864e5).toISOString(), plan: "Free", source: "demo" }) });
+  const initial = await core.run("getdashboard");
+  const { dashboard: first } = await core.run("startdemo", { scope: initial.scope, expectedRevision: initial.revision, withDashboard: true });
+  const call = async (name, input) => { await new Promise((r) => setTimeout(r, 120)); return core.run(name, input); };
+  window.meter = renderUsageMeter(app, first, { theme, locale, scheduled: true, actions: q.get("state") === "readonly" ? {} : createActions(call, { scope: first.scope, revision: first.revision }) });
+}
+</script></body></html>

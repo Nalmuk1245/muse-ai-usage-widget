@@ -1,0 +1,57 @@
+{
+  "name": "muse-ai-usage-widget",
+  "version": "0.1.5",
+  "description": "Usage limits for Muse, GPT and Claude in one widget and one page. Plain JavaScript, no runtime dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./server": {
+      "types": "./server/usage-core.d.ts",
+      "default": "./server/usage-core.js"
+    },
+    "./sqlite-store": {
+      "types": "./server/sqlite-store.d.ts",
+      "default": "./server/sqlite-store.js"
+    }
+  },
+  "files": [
+    "src",
+    "demo",
+    "README.md",
+    "README.ko.md",
+    "LICENSE",
+    "NOTICE.md",
+    "server",
+    "docs",
+    "test"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "demo": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "test": "node --test test/core.test.js test/server.test.js",
+    "test:browser": "node test/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0",
+    "axe-core": "^4.10.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
