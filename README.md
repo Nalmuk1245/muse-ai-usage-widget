@@ -105,6 +105,12 @@ function Page({ first, actions }) {
 }
 ```
 
+## Verification and safe use
+
+Version 0.1.5 was installed in a new Muse Space with synthetic data. Demo transitions, manual entry and clearing, and widget renders were checked. Independent end-to-end verification of the Muse host's owner authorization and rollback on an interrupted transaction was not possible. If those requirements cannot be verified in your own installation, keep it in demo or read-only mode; do not connect real readings. Scope and revision are stale-view guards, not credentials.
+
+Home Screen widgets update only when the host renders them again using the latest dashboard. An earlier snapshot may remain visible after a reset. Native iOS refresh timing has not been verified, and no fixed refresh interval is promised.
+
 ## Good to know
 
 - An unknown value shows `—`, never a guess. A reading older than 90 minutes is marked stale.

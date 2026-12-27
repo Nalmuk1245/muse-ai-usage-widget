@@ -2,6 +2,8 @@
 
 The manual setup requires an authenticated server action bridge and transactional storage in the new Space. This package does not implement a login or depend on a chat service. Paths and registration APIs depend on the host. Stop if owner checks, transactions or secure random values are unavailable.
 
+**Host verification boundary:** The reference owner-scoped SQLite adapter has regression tests, and a fresh Muse Space was tested with synthetic data. Neither this package nor `scope`/`revision` guarantees that a host enforces authentication, transaction rollback or current widget snapshots. Verify those properties of your own host bridge before enabling real reads or writes. Otherwise use only isolated demo data or a read-only view. On widget refresh, the host must query and pass the latest authorized dashboard; the widget itself cannot reject an old snapshot from the host or schedule an iOS reload.
+
 ## Register the server
 
 1. Resolve the signed-in user and the Space's owner and ID from the **trusted server session and host registry** on every request. Reject missing or unequal identities before reads or writes. Never spread client inputs into these options. Register only named handlers. Use the host's authenticated, same-origin action channel and return parsed results or throw on failure. Do not log usage or session data.
